@@ -11,3 +11,69 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.nav-Link {
+  margin-left: 40px;
+}
+
+#supportHero {
+  background-color: rgb(56, 126, 209);
+  color: white;
+  padding: 2rem 1rem;
+}
+
+#supportHero a {
+  color: white;
+  text-decoration: none;
+}
+
+#supportHero a:hover {
+  text-decoration: underline;
+}
+
+#supportWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#supportHero input {
+  padding: 1rem 1.5rem;
+  width: 100%;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  border: none;
+  margin: 1rem 0;
+}
+
+#supportcol {
+  padding-left: 90px;
+  max-width: 100%;
+  margin: 0 auto;
+
+}
+
+/* Make link groups stack neatly */
+.link-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+ol {
+  padding-left: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  #supportWrapper {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+  }
+
+  #supportcol {
+    flex-direction: column;
+    padding: 0 1rem;
+  }
+}
